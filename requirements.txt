@@ -1,0 +1,13 @@
+numpy>=1.24
+opencv-python-headless>=4.8
+scikit-image>=0.21
+scipy>=1.11
+matplotlib>=3.7
+pandas>=2.0
+tqdm>=4.65
+
+# ML (install when ready to train):
+# cellpose>=3.0
+# torch>=2.0
+# stardist>=0.8
+# tensorflow>=2.12
